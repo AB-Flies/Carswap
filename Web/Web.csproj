@@ -1,0 +1,515 @@
+﻿<Project ToolsVersion="15.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="..\packages\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.2.0.1\build\net46\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.props" Condition="Exists('..\packages\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.2.0.1\build\net46\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.props')" />
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProductVersion>
+    </ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{5721916A-04D4-483A-90D5-CA3793B68D13}</ProjectGuid>
+    <ProjectTypeGuids>{349c5851-65df-11da-9384-00065b846f21};{fae04ec0-301f-11d3-bf4b-00c04f79efbc}</ProjectTypeGuids>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>Web</RootNamespace>
+    <AssemblyName>Web</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <UseIISExpress>true</UseIISExpress>
+    <Use64BitIISExpress />
+    <IISExpressSSLPort>44313</IISExpressSSLPort>
+    <IISExpressAnonymousAuthentication />
+    <IISExpressWindowsAuthentication />
+    <IISExpressUseClassicPipelineMode />
+    <UseGlobalApplicationHostFile />
+    <NuGetPackageImportStamp>
+    </NuGetPackageImportStamp>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="PresentationFramework" />
+    <Reference Include="System.Web.DynamicData" />
+    <Reference Include="System.Web.Entity" />
+    <Reference Include="System.Web.ApplicationServices" />
+    <Reference Include="System.ComponentModel.DataAnnotations" />
+    <Reference Include="System" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="System.Web.Extensions" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Web" />
+    <Reference Include="System.Xml" />
+    <Reference Include="System.Configuration" />
+    <Reference Include="System.Web.Services" />
+    <Reference Include="System.EnterpriseServices" />
+  </ItemGroup>
+  <ItemGroup>
+    <Reference Include="Microsoft.CodeDom.Providers.DotNetCompilerPlatform">
+      <HintPath>..\packages\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.2.0.1\lib\net45\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="App_Data\Database.mdf" />
+    <Content Include="App_Data\Database_log.ldf">
+      <DependentUpon>Database.mdf</DependentUpon>
+    </Content>
+    <Content Include="App_Data\Insertar_BD.sql" />
+    <Content Include="App_Data\Create_BD.sql" />
+    <Content Include="assets\dist\css\bootstrap.min.css" />
+    <Content Include="assets\dist\css\bootstrap.rtl.min.css" />
+    <Content Include="assets\dist\js\bootstrap.bundle.min.js" />
+    <Content Include="assets\images\carousel\1.jpg" />
+    <Content Include="assets\images\carousel\2.jpg" />
+    <Content Include="assets\images\carousel\3.jpg" />
+    <Content Include="assets\images\cover.jpg" />
+    <Content Include="assets\images\flags\Abkhazia.png" />
+    <Content Include="assets\images\flags\Afghanistan.png" />
+    <Content Include="assets\images\flags\Aland.png" />
+    <Content Include="assets\images\flags\Albania.png" />
+    <Content Include="assets\images\flags\Algeria.png" />
+    <Content Include="assets\images\flags\American-Samoa.png" />
+    <Content Include="assets\images\flags\Andorra.png" />
+    <Content Include="assets\images\flags\Angola.png" />
+    <Content Include="assets\images\flags\Anguilla.png" />
+    <Content Include="assets\images\flags\Antarctica.png" />
+    <Content Include="assets\images\flags\Antigua-and-Barbuda.png" />
+    <Content Include="assets\images\flags\Argentina.png" />
+    <Content Include="assets\images\flags\Armenia.png" />
+    <Content Include="assets\images\flags\Aruba.png" />
+    <Content Include="assets\images\flags\Australia.png" />
+    <Content Include="assets\images\flags\Austria.png" />
+    <Content Include="assets\images\flags\Azerbaijan.png" />
+    <Content Include="assets\images\flags\Bahamas.png" />
+    <Content Include="assets\images\flags\Bahrain.png" />
+    <Content Include="assets\images\flags\Bangladesh.png" />
+    <Content Include="assets\images\flags\Barbados.png" />
+    <Content Include="assets\images\flags\Basque-Country.png" />
+    <Content Include="assets\images\flags\Belarus.png" />
+    <Content Include="assets\images\flags\Belgium.png" />
+    <Content Include="assets\images\flags\Belize.png" />
+    <Content Include="assets\images\flags\Benin.png" />
+    <Content Include="assets\images\flags\Bermuda.png" />
+    <Content Include="assets\images\flags\Bhutan.png" />
+    <Content Include="assets\images\flags\Bolivia.png" />
+    <Content Include="assets\images\flags\Bosnia-and-Herzegovina.png" />
+    <Content Include="assets\images\flags\Botswana.png" />
+    <Content Include="assets\images\flags\Brazil.png" />
+    <Content Include="assets\images\flags\British-Antarctic-Territory.png" />
+    <Content Include="assets\images\flags\British-Virgin-Islands.png" />
+    <Content Include="assets\images\flags\Brunei.png" />
+    <Content Include="assets\images\flags\Bulgaria.png" />
+    <Content Include="assets\images\flags\Burkina-Faso.png" />
+    <Content Include="assets\images\flags\Burundi.png" />
+    <Content Include="assets\images\flags\Cambodia.png" />
+    <Content Include="assets\images\flags\Cameroon.png" />
+    <Content Include="assets\images\flags\Canada.png" />
+    <Content Include="assets\images\flags\Canary-Islands.png" />
+    <Content Include="assets\images\flags\Cape-Verde.png" />
+    <Content Include="assets\images\flags\Cayman-Islands.png" />
+    <Content Include="assets\images\flags\Central-African-Republic.png" />
+    <Content Include="assets\images\flags\Chad.png" />
+    <Content Include="assets\images\flags\Chile.png" />
+    <Content Include="assets\images\flags\China.png" />
+    <Content Include="assets\images\flags\Christmas-Island.png" />
+    <Content Include="assets\images\flags\Cocos-Keeling-Islands.png" />
+    <Content Include="assets\images\flags\Colombia.png" />
+    <Content Include="assets\images\flags\Commonwealth.png" />
+    <Content Include="assets\images\flags\Comoros.png" />
+    <Content Include="assets\images\flags\Cook-Islands.png" />
+    <Content Include="assets\images\flags\Costa-Rica.png" />
+    <Content Include="assets\images\flags\Cote-dIvoire.png" />
+    <Content Include="assets\images\flags\Croatia.png" />
+    <Content Include="assets\images\flags\Cuba.png" />
+    <Content Include="assets\images\flags\Curacao.png" />
+    <Content Include="assets\images\flags\Cyprus.png" />
+    <Content Include="assets\images\flags\Czech-Republic.png" />
+    <Content Include="assets\images\flags\Democratic-Republic-of-the-Congo.png" />
+    <Content Include="assets\images\flags\Denmark.png" />
+    <Content Include="assets\images\flags\Djibouti.png" />
+    <Content Include="assets\images\flags\Dominica.png" />
+    <Content Include="assets\images\flags\Dominican-Republic.png" />
+    <Content Include="assets\images\flags\East-Timor.png" />
+    <Content Include="assets\images\flags\Ecuador.png" />
+    <Content Include="assets\images\flags\Egypt.png" />
+    <Content Include="assets\images\flags\El-Salvador.png" />
+    <Content Include="assets\images\flags\England.png" />
+    <Content Include="assets\images\flags\Equatorial-Guinea.png" />
+    <Content Include="assets\images\flags\Eritrea.png" />
+    <Content Include="assets\images\flags\Estonia.png" />
+    <Content Include="assets\images\flags\Ethiopia.png" />
+    <Content Include="assets\images\flags\European-Union.png" />
+    <Content Include="assets\images\flags\Falkland-Islands.png" />
+    <Content Include="assets\images\flags\Faroes.png" />
+    <Content Include="assets\images\flags\Fiji.png" />
+    <Content Include="assets\images\flags\Finland.png" />
+    <Content Include="assets\images\flags\France.png" />
+    <Content Include="assets\images\flags\French-Polynesia.png" />
+    <Content Include="assets\images\flags\French-Southern-Territories.png" />
+    <Content Include="assets\images\flags\Gabon.png" />
+    <Content Include="assets\images\flags\Gambia.png" />
+    <Content Include="assets\images\flags\Georgia.png" />
+    <Content Include="assets\images\flags\Germany.png" />
+    <Content Include="assets\images\flags\Ghana.png" />
+    <Content Include="assets\images\flags\Gibraltar.png" />
+    <Content Include="assets\images\flags\GoSquared.png" />
+    <Content Include="assets\images\flags\Greece.png" />
+    <Content Include="assets\images\flags\Greenland.png" />
+    <Content Include="assets\images\flags\Grenada.png" />
+    <Content Include="assets\images\flags\Guam.png" />
+    <Content Include="assets\images\flags\Guatemala.png" />
+    <Content Include="assets\images\flags\Guernsey.png" />
+    <Content Include="assets\images\flags\Guinea-Bissau.png" />
+    <Content Include="assets\images\flags\Guinea.png" />
+    <Content Include="assets\images\flags\Guyana.png" />
+    <Content Include="assets\images\flags\Haiti.png" />
+    <Content Include="assets\images\flags\Honduras.png" />
+    <Content Include="assets\images\flags\Hong-Kong.png" />
+    <Content Include="assets\images\flags\Hungary.png" />
+    <Content Include="assets\images\flags\Iceland.png" />
+    <Content Include="assets\images\flags\India.png" />
+    <Content Include="assets\images\flags\Indonesia.png" />
+    <Content Include="assets\images\flags\Iran.png" />
+    <Content Include="assets\images\flags\Iraq.png" />
+    <Content Include="assets\images\flags\Ireland.png" />
+    <Content Include="assets\images\flags\Isle-of-Man.png" />
+    <Content Include="assets\images\flags\Israel.png" />
+    <Content Include="assets\images\flags\Italy.png" />
+    <Content Include="assets\images\flags\Jamaica.png" />
+    <Content Include="assets\images\flags\Japan.png" />
+    <Content Include="assets\images\flags\Jersey.png" />
+    <Content Include="assets\images\flags\Jordan.png" />
+    <Content Include="assets\images\flags\Kazakhstan.png" />
+    <Content Include="assets\images\flags\Kenya.png" />
+    <Content Include="assets\images\flags\Kiribati.png" />
+    <Content Include="assets\images\flags\Kosovo.png" />
+    <Content Include="assets\images\flags\Kuwait.png" />
+    <Content Include="assets\images\flags\Kyrgyzstan.png" />
+    <Content Include="assets\images\flags\Laos.png" />
+    <Content Include="assets\images\flags\Latvia.png" />
+    <Content Include="assets\images\flags\Lebanon.png" />
+    <Content Include="assets\images\flags\Lesotho.png" />
+    <Content Include="assets\images\flags\Liberia.png" />
+    <Content Include="assets\images\flags\Libya.png" />
+    <Content Include="assets\images\flags\Liechtenstein.png" />
+    <Content Include="assets\images\flags\Lithuania.png" />
+    <Content Include="assets\images\flags\Luxembourg.png" />
+    <Content Include="assets\images\flags\Macau.png" />
+    <Content Include="assets\images\flags\Macedonia.png" />
+    <Content Include="assets\images\flags\Madagascar.png" />
+    <Content Include="assets\images\flags\Malawi.png" />
+    <Content Include="assets\images\flags\Malaysia.png" />
+    <Content Include="assets\images\flags\Maldives.png" />
+    <Content Include="assets\images\flags\Mali.png" />
+    <Content Include="assets\images\flags\Malta.png" />
+    <Content Include="assets\images\flags\Mars.png" />
+    <Content Include="assets\images\flags\Marshall-Islands.png" />
+    <Content Include="assets\images\flags\Martinique.png" />
+    <Content Include="assets\images\flags\Mauritania.png" />
+    <Content Include="assets\images\flags\Mauritius.png" />
+    <Content Include="assets\images\flags\Mayotte.png" />
+    <Content Include="assets\images\flags\Mexico.png" />
+    <Content Include="assets\images\flags\Micronesia.png" />
+    <Content Include="assets\images\flags\Moldova.png" />
+    <Content Include="assets\images\flags\Monaco.png" />
+    <Content Include="assets\images\flags\Mongolia.png" />
+    <Content Include="assets\images\flags\Montenegro.png" />
+    <Content Include="assets\images\flags\Montserrat.png" />
+    <Content Include="assets\images\flags\Morocco.png" />
+    <Content Include="assets\images\flags\Mozambique.png" />
+    <Content Include="assets\images\flags\Myanmar.png" />
+    <Content Include="assets\images\flags\Nagorno-Karabakh.png" />
+    <Content Include="assets\images\flags\Namibia.png" />
+    <Content Include="assets\images\flags\NATO.png" />
+    <Content Include="assets\images\flags\Nauru.png" />
+    <Content Include="assets\images\flags\Nepal.png" />
+    <Content Include="assets\images\flags\Netherlands-Antilles.png" />
+    <Content Include="assets\images\flags\Netherlands.png" />
+    <Content Include="assets\images\flags\New-Caledonia.png" />
+    <Content Include="assets\images\flags\New-Zealand.png" />
+    <Content Include="assets\images\flags\Nicaragua.png" />
+    <Content Include="assets\images\flags\Niger.png" />
+    <Content Include="assets\images\flags\Nigeria.png" />
+    <Content Include="assets\images\flags\Niue.png" />
+    <Content Include="assets\images\flags\Norfolk-Island.png" />
+    <Content Include="assets\images\flags\North-Korea.png" />
+    <Content Include="assets\images\flags\Northern-Cyprus.png" />
+    <Content Include="assets\images\flags\Northern-Mariana-Islands.png" />
+    <Content Include="assets\images\flags\Norway.png" />
+    <Content Include="assets\images\flags\Olympics.png" />
+    <Content Include="assets\images\flags\Oman.png" />
+    <Content Include="assets\images\flags\Pakistan.png" />
+    <Content Include="assets\images\flags\Palau.png" />
+    <Content Include="assets\images\flags\Palestine.png" />
+    <Content Include="assets\images\flags\Panama.png" />
+    <Content Include="assets\images\flags\Papua-New-Guinea.png" />
+    <Content Include="assets\images\flags\Paraguay.png" />
+    <Content Include="assets\images\flags\Peru.png" />
+    <Content Include="assets\images\flags\Philippines.png" />
+    <Content Include="assets\images\flags\Pitcairn-Islands.png" />
+    <Content Include="assets\images\flags\Poland.png" />
+    <Content Include="assets\images\flags\Portugal.png" />
+    <Content Include="assets\images\flags\Puerto-Rico.png" />
+    <Content Include="assets\images\flags\Qatar.png" />
+    <Content Include="assets\images\flags\Red-Cross.png" />
+    <Content Include="assets\images\flags\Republic-of-the-Congo.png" />
+    <Content Include="assets\images\flags\Romania.png" />
+    <Content Include="assets\images\flags\Russia.png" />
+    <Content Include="assets\images\flags\Rwanda.png" />
+    <Content Include="assets\images\flags\Saint-Barthelemy.png" />
+    <Content Include="assets\images\flags\Saint-Helena.png" />
+    <Content Include="assets\images\flags\Saint-Kitts-and-Nevis.png" />
+    <Content Include="assets\images\flags\Saint-Lucia.png" />
+    <Content Include="assets\images\flags\Saint-Martin.png" />
+    <Content Include="assets\images\flags\Saint-Vincent-and-the-Grenadines.png" />
+    <Content Include="assets\images\flags\Samoa.png" />
+    <Content Include="assets\images\flags\San-Marino.png" />
+    <Content Include="assets\images\flags\Sao-Tome-and-Principe.png" />
+    <Content Include="assets\images\flags\Saudi-Arabia.png" />
+    <Content Include="assets\images\flags\Scotland.png" />
+    <Content Include="assets\images\flags\Senegal.png" />
+    <Content Include="assets\images\flags\Serbia.png" />
+    <Content Include="assets\images\flags\Seychelles.png" />
+    <Content Include="assets\images\flags\Sierra-Leone.png" />
+    <Content Include="assets\images\flags\Singapore.png" />
+    <Content Include="assets\images\flags\Slovakia.png" />
+    <Content Include="assets\images\flags\Slovenia.png" />
+    <Content Include="assets\images\flags\Solomon-Islands.png" />
+    <Content Include="assets\images\flags\Somalia.png" />
+    <Content Include="assets\images\flags\Somaliland.png" />
+    <Content Include="assets\images\flags\South-Africa.png" />
+    <Content Include="assets\images\flags\South-Georgia-and-the-South-Sandwich-Islands.png" />
+    <Content Include="assets\images\flags\South-Korea.png" />
+    <Content Include="assets\images\flags\South-Ossetia.png" />
+    <Content Include="assets\images\flags\South-Sudan.png" />
+    <Content Include="assets\images\flags\Spain.png" />
+    <Content Include="assets\images\flags\Sri-Lanka.png" />
+    <Content Include="assets\images\flags\Sudan.png" />
+    <Content Include="assets\images\flags\Suriname.png" />
+    <Content Include="assets\images\flags\Swaziland.png" />
+    <Content Include="assets\images\flags\Sweden.png" />
+    <Content Include="assets\images\flags\Switzerland.png" />
+    <Content Include="assets\images\flags\Syria.png" />
+    <Content Include="assets\images\flags\Taiwan.png" />
+    <Content Include="assets\images\flags\Tajikistan.png" />
+    <Content Include="assets\images\flags\Tanzania.png" />
+    <Content Include="assets\images\flags\Thailand.png" />
+    <Content Include="assets\images\flags\Togo.png" />
+    <Content Include="assets\images\flags\Tokelau.png" />
+    <Content Include="assets\images\flags\Tonga.png" />
+    <Content Include="assets\images\flags\Trinidad-and-Tobago.png" />
+    <Content Include="assets\images\flags\Tunisia.png" />
+    <Content Include="assets\images\flags\Turkey.png" />
+    <Content Include="assets\images\flags\Turkmenistan.png" />
+    <Content Include="assets\images\flags\Turks-and-Caicos-Islands.png" />
+    <Content Include="assets\images\flags\Tuvalu.png" />
+    <Content Include="assets\images\flags\Uganda.png" />
+    <Content Include="assets\images\flags\Ukraine.png" />
+    <Content Include="assets\images\flags\United-Arab-Emirates.png" />
+    <Content Include="assets\images\flags\United-Kingdom.png" />
+    <Content Include="assets\images\flags\United-Nations.png" />
+    <Content Include="assets\images\flags\United-States.png" />
+    <Content Include="assets\images\flags\Unknown.png" />
+    <Content Include="assets\images\flags\Uruguay.png" />
+    <Content Include="assets\images\flags\US-Virgin-Islands.png" />
+    <Content Include="assets\images\flags\Uzbekistan.png" />
+    <Content Include="assets\images\flags\Vanuatu.png" />
+    <Content Include="assets\images\flags\Vatican-City.png" />
+    <Content Include="assets\images\flags\Venezuela.png" />
+    <Content Include="assets\images\flags\Vietnam.png" />
+    <Content Include="assets\images\flags\Wales.png" />
+    <Content Include="assets\images\flags\Wallis-And-Futuna.png" />
+    <Content Include="assets\images\flags\Western-Sahara.png" />
+    <Content Include="assets\images\flags\Yemen.png" />
+    <Content Include="assets\images\flags\Zambia.png" />
+    <Content Include="assets\images\flags\Zimbabwe.png" />
+    <Content Include="assets\images\logo.png" />
+    <Content Include="assets\images\placeholder-profile-picture.png" />
+    <Content Include="assets\images\placeholder.png" />
+    <Content Include="assets\images\productos\13.jpeg" />
+    <Content Include="assets\images\productos\12.jpeg" />
+    <Content Include="assets\images\productos\11.jpeg" />
+    <Content Include="assets\images\productos\8.png" />
+    <Content Include="assets\images\productos\9.png" />
+    <Content Include="assets\images\productos\10.jpeg" />
+    <Content Include="assets\images\productos\15.png" />
+    <Content Include="assets\images\productos\14.png" />
+    <Content Include="assets\images\productos\16.png" />
+    <Content Include="assets\images\productos\5.jpeg" />
+    <Content Include="assets\images\productos\7.jpeg" />
+    <Content Include="assets\images\productos\4.png" />
+    <Content Include="assets\images\productos\6.jpeg" />
+    <Content Include="assets\images\productos\1.jpeg" />
+    <Content Include="assets\images\productos\2.jpeg" />
+    <Content Include="assets\images\productos\3.jpeg" />
+    <Content Include="code\aspx\Carrito.aspx" />
+    <Content Include="code\aspx\Citas.aspx" />
+    <Content Include="code\aspx\Cover.aspx" />
+    <Content Include="code\aspx\Datos.aspx" />
+    <Content Include="code\aspx\Historial.aspx" />
+    <Content Include="code\aspx\Metricas.aspx" />
+    <Content Include="code\aspx\Seguros.aspx" />
+    <Content Include="code\aspx\Productos.aspx" />
+    <Content Include="code\aspx\Producto.aspx" />
+    <Content Include="code\css\cover.css" />
+    <Content Include="code\css\datepicker.css" />
+    <Content Include="code\css\master.css" />
+    <Content Include="code\css\seguros.css" />
+    <Content Include="code\css\productos.css" />
+    <Content Include="code\css\metricas.css" />
+    <Content Include="code\js\logIn.js" />
+    <Content Include="code\js\metricas.js" />
+    <Content Include="Web.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="code\aspx\Carrito.aspx.cs">
+      <DependentUpon>Carrito.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="code\aspx\Carrito.aspx.designer.cs">
+      <DependentUpon>Carrito.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="code\aspx\Citas.aspx.cs">
+      <DependentUpon>Citas.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="code\aspx\Citas.aspx.designer.cs">
+      <DependentUpon>Citas.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="code\aspx\Cover.aspx.cs">
+      <DependentUpon>Cover.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="code\aspx\Cover.aspx.designer.cs">
+      <DependentUpon>Cover.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="code\aspx\Datos.aspx.cs">
+      <DependentUpon>Datos.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="code\aspx\Datos.aspx.designer.cs">
+      <DependentUpon>Datos.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="code\aspx\Historial.aspx.cs">
+      <DependentUpon>Historial.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="code\aspx\Historial.aspx.designer.cs">
+      <DependentUpon>Historial.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="code\aspx\Metricas.aspx.cs">
+      <DependentUpon>Metricas.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="code\aspx\Metricas.aspx.designer.cs">
+      <DependentUpon>Metricas.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="code\aspx\Seguros.aspx.cs">
+      <DependentUpon>Seguros.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="code\aspx\Seguros.aspx.designer.cs">
+      <DependentUpon>Seguros.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="code\aspx\Productos.aspx.cs">
+      <DependentUpon>Productos.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="code\aspx\Productos.aspx.designer.cs">
+      <DependentUpon>Productos.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="code\aspx\Producto.aspx.cs">
+      <DependentUpon>Producto.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="code\aspx\Producto.aspx.designer.cs">
+      <DependentUpon>Producto.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="code\master\Menu.Master.cs">
+      <DependentUpon>Menu.Master</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="code\master\Menu.Master.designer.cs">
+      <DependentUpon>Menu.Master</DependentUpon>
+    </Compile>
+    <Compile Include="Properties\AssemblyInfo.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="assets\dist\css\bootstrap.min.css.map" />
+    <Content Include="assets\dist\css\bootstrap.rtl.min.css.map" />
+    <Content Include="assets\dist\js\bootstrap.bundle.min.js.map" />
+    <Content Include="code\master\Menu.Master" />
+    <None Include="packages.config" />
+    <None Include="Web.Debug.config">
+      <DependentUpon>Web.config</DependentUpon>
+    </None>
+    <None Include="Web.Release.config">
+      <DependentUpon>Web.config</DependentUpon>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\Library\Library.csproj">
+      <Project>{bfc4fc26-8524-41a6-b996-be19a743a9c9}</Project>
+      <Name>Library</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <ItemGroup>
+    <Folder Include="assets\images\usuarios\" />
+  </ItemGroup>
+  <PropertyGroup>
+    <VisualStudioVersion Condition="'$(VisualStudioVersion)' == ''">10.0</VisualStudioVersion>
+    <VSToolsPath Condition="'$(VSToolsPath)' == ''">$(MSBuildExtensionsPath32)\Microsoft\VisualStudio\v$(VisualStudioVersion)</VSToolsPath>
+  </PropertyGroup>
+  <Import Project="$(MSBuildBinPath)\Microsoft.CSharp.targets" />
+  <Import Project="$(VSToolsPath)\WebApplications\Microsoft.WebApplication.targets" Condition="'$(VSToolsPath)' != ''" />
+  <Import Project="$(MSBuildExtensionsPath32)\Microsoft\VisualStudio\v10.0\WebApplications\Microsoft.WebApplication.targets" Condition="false" />
+  <ProjectExtensions>
+    <VisualStudio>
+      <FlavorProperties GUID="{349c5851-65df-11da-9384-00065b846f21}">
+        <WebProjectProperties>
+          <UseIIS>True</UseIIS>
+          <AutoAssignPort>True</AutoAssignPort>
+          <DevelopmentServerPort>54410</DevelopmentServerPort>
+          <DevelopmentServerVPath>/</DevelopmentServerVPath>
+          <IISUrl>https://localhost:44313/</IISUrl>
+          <NTLMAuthentication>False</NTLMAuthentication>
+          <UseCustomServer>False</UseCustomServer>
+          <CustomServerUrl>
+          </CustomServerUrl>
+          <SaveServerSettingsInUserFile>False</SaveServerSettingsInUserFile>
+        </WebProjectProperties>
+      </FlavorProperties>
+    </VisualStudio>
+  </ProjectExtensions>
+  <Target Name="EnsureNuGetPackageBuildImports" BeforeTargets="PrepareForBuild">
+    <PropertyGroup>
+      <ErrorText>Este proyecto hace referencia a los paquetes NuGet que faltan en este equipo. Use la restauración de paquetes NuGet para descargarlos. Para obtener más información, consulte http://go.microsoft.com/fwlink/?LinkID=322105. El archivo que falta es {0}.</ErrorText>
+    </PropertyGroup>
+    <Error Condition="!Exists('..\packages\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.2.0.1\build\net46\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.props')" Text="$([System.String]::Format('$(ErrorText)', '..\packages\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.2.0.1\build\net46\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.props'))" />
+  </Target>
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>

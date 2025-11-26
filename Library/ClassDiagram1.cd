@@ -1,0 +1,234 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ClassDiagram MajorVersion="1" MinorVersion="1">
+  <Comment CommentText="Productos en carrito y pedido son diccionarios [id_producto]: cantidad">
+    <Position X="7.7" Y="10.817" Height="0.75" Width="1.7" />
+  </Comment>
+  <Class Name="Library.ENCarrito">
+    <Position X="5.5" Y="9.5" Width="1.5" />
+    <Compartments>
+      <Compartment Name="Fields" Collapsed="true" />
+      <Compartment Name="Methods" Collapsed="true" />
+    </Compartments>
+    <TypeIdentifier>
+      <HashCode>AAQCAAQAAAAAAAAAQABAAAAgAAEEAEAAAAABAAJAAAA=</HashCode>
+      <FileName>ENCarrito.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Library.ENCita">
+    <Position X="3.5" Y="8" Width="1.5" />
+    <Compartments>
+      <Compartment Name="Fields" Collapsed="true" />
+      <Compartment Name="Methods" Collapsed="true" />
+    </Compartments>
+    <NestedTypes>
+      <Enum Name="Library.ENCita.MotivoEnum" Collapsed="true">
+        <TypeIdentifier>
+          <NewMemberFileName>ENCita.cs</NewMemberFileName>
+        </TypeIdentifier>
+      </Enum>
+    </NestedTypes>
+    <TypeIdentifier>
+      <HashCode>AAQCAAAAAQAAAAEAkCAAAIAgAAEAAEAAAAAAAAAAAgA=</HashCode>
+      <FileName>ENCita.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Library.ENMarca">
+    <Position X="3.5" Y="0.5" Width="1.5" />
+    <Compartments>
+      <Compartment Name="Fields" Collapsed="true" />
+      <Compartment Name="Methods" Collapsed="true" />
+    </Compartments>
+    <TypeIdentifier>
+      <HashCode>AAAAABAAAAACAAAAEAAAAAAAAAEAAEAAAAAAAAAAAAA=</HashCode>
+      <FileName>ENMarca.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Library.ENPedido">
+    <Position X="10" Y="9.25" Width="1.5" />
+    <Compartments>
+      <Compartment Name="Fields" Collapsed="true" />
+      <Compartment Name="Methods" Collapsed="true" />
+    </Compartments>
+    <TypeIdentifier>
+      <HashCode>AAQCAAAAAIBAAACA0AIAAIAiBAEAAEAAAAAAAAAAAgA=</HashCode>
+      <FileName>ENPedido.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Library.ENProducto">
+    <Position X="8" Y="0.75" Width="1.5" />
+    <Compartments>
+      <Compartment Name="Fields" Collapsed="true" />
+      <Compartment Name="Methods" Collapsed="true" />
+    </Compartments>
+    <AssociationLine Name="Reseñas" Type="Library.ENReseña" FixedFromPoint="true" FixedToPoint="true">
+      <Path>
+        <Point X="8" Y="3.375" />
+        <Point X="6.375" Y="3.375" />
+        <Point X="6.375" Y="5.25" />
+      </Path>
+    </AssociationLine>
+    <TypeIdentifier>
+      <HashCode>BAQCABAAABACMAAkEABAgAAxgAEBAFAAgABAAAIAAEQ=</HashCode>
+      <FileName>ENProducto.cs</FileName>
+    </TypeIdentifier>
+    <ShowAsAssociation>
+      <Property Name="Tipo" />
+      <Property Name="Marca" />
+    </ShowAsAssociation>
+    <ShowAsCollectionAssociation>
+      <Property Name="Reseñas" />
+    </ShowAsCollectionAssociation>
+  </Class>
+  <Class Name="Library.ENRenting">
+    <Position X="15" Y="7.25" Width="1.5" />
+    <Compartments>
+      <Compartment Name="Fields" Collapsed="true" />
+      <Compartment Name="Methods" Collapsed="true" />
+    </Compartments>
+    <NestedTypes>
+      <Enum Name="Library.ENRenting.DuracionRenting" Collapsed="true">
+        <TypeIdentifier>
+          <NewMemberFileName>ENRenting.cs</NewMemberFileName>
+        </TypeIdentifier>
+      </Enum>
+    </NestedTypes>
+    <AssociationLine Name="Producto" Type="Library.ENProducto" FixedFromPoint="true" FixedToPoint="true">
+      <Path>
+        <Point X="15.75" Y="7.25" />
+        <Point X="15.75" Y="1.218" />
+        <Point X="9.5" Y="1.218" />
+      </Path>
+    </AssociationLine>
+    <TypeIdentifier>
+      <HashCode>AAQCAAAAAABAAAAAUAACAAAwAgEBEEAAAQAAAAAAAgA=</HashCode>
+      <FileName>ENRenting.cs</FileName>
+    </TypeIdentifier>
+    <ShowAsAssociation>
+      <Property Name="Producto" />
+    </ShowAsAssociation>
+  </Class>
+  <Class Name="Library.ENReseña">
+    <Position X="5.25" Y="5.25" Width="1.5" />
+    <Compartments>
+      <Compartment Name="Fields" Collapsed="true" />
+      <Compartment Name="Methods" Collapsed="true" />
+    </Compartments>
+    <TypeIdentifier>
+      <HashCode>AAwigAAAIAAAAAAAEAAAAABgAAEAQEAAAAAAAAAIAoA=</HashCode>
+      <FileName>ENReseña.cs</FileName>
+    </TypeIdentifier>
+    <ShowAsAssociation>
+      <Property Name="Autor" />
+    </ShowAsAssociation>
+  </Class>
+  <Class Name="Library.ENReserva">
+    <Position X="10.75" Y="3.5" Width="1.5" />
+    <Compartments>
+      <Compartment Name="Fields" Collapsed="true" />
+      <Compartment Name="Methods" Collapsed="true" />
+    </Compartments>
+    <NestedTypes>
+      <Enum Name="Library.ENReserva.EstadoEnum" Collapsed="true">
+        <TypeIdentifier>
+          <NewMemberFileName>ENReserva.cs</NewMemberFileName>
+        </TypeIdentifier>
+      </Enum>
+    </NestedTypes>
+    <AssociationLine Name="Producto" Type="Library.ENProducto" FixedFromPoint="true" FixedToPoint="true">
+      <Path>
+        <Point X="11.5" Y="3.5" />
+        <Point X="11.5" Y="2.913" />
+        <Point X="9.5" Y="2.913" />
+      </Path>
+    </AssociationLine>
+    <TypeIdentifier>
+      <HashCode>AAACCAAAAQBAAAEAQAAAAAAAAAAAAEAAAAAAAAAAAgg=</HashCode>
+      <FileName>ENReserva.cs</FileName>
+    </TypeIdentifier>
+    <ShowAsAssociation>
+      <Property Name="Producto" />
+    </ShowAsAssociation>
+  </Class>
+  <Class Name="Library.ENSeguro">
+    <Position X="13" Y="4.5" Width="1.5" />
+    <Compartments>
+      <Compartment Name="Fields" Collapsed="true" />
+      <Compartment Name="Methods" Collapsed="true" />
+    </Compartments>
+    <NestedTypes>
+      <Enum Name="Library.ENSeguro._tipoSeguroEnum" Collapsed="true">
+        <TypeIdentifier>
+          <NewMemberFileName>ENSeguro.cs</NewMemberFileName>
+        </TypeIdentifier>
+      </Enum>
+    </NestedTypes>
+    <AssociationLine Name="Producto" Type="Library.ENProducto" FixedFromPoint="true" FixedToPoint="true">
+      <Path>
+        <Point X="13.75" Y="4.5" />
+        <Point X="13.75" Y="1.977" />
+        <Point X="9.5" Y="1.977" />
+      </Path>
+    </AssociationLine>
+    <TypeIdentifier>
+      <HashCode>AAwCAIAAAAAAAAAAUABAAAAxAAEAAEAAAIAAAAAAIEA=</HashCode>
+      <FileName>ENSeguro.cs</FileName>
+    </TypeIdentifier>
+    <ShowAsAssociation>
+      <Property Name="Producto" />
+    </ShowAsAssociation>
+  </Class>
+  <Class Name="Library.ENTipoProducto">
+    <Position X="3.5" Y="2.5" Width="1.5" />
+    <Compartments>
+      <Compartment Name="Fields" Collapsed="true" />
+      <Compartment Name="Methods" Collapsed="true" />
+    </Compartments>
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAEAAAAAAAAAEBAEAAAAAAAAAAAAQ=</HashCode>
+      <FileName>ENTipoProducto.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Library.ENUsuario">
+    <Position X="8" Y="4.75" Width="1.5" />
+    <Compartments>
+      <Compartment Name="Fields" Collapsed="true" />
+      <Compartment Name="Methods" Collapsed="true" />
+    </Compartments>
+    <AssociationLine Name="Carrito" Type="Library.ENCarrito" FixedFromPoint="true" FixedToPoint="true">
+      <Path>
+        <Point X="8.594" Y="7.911" />
+        <Point X="8.594" Y="10.308" />
+        <Point X="7" Y="10.308" />
+      </Path>
+    </AssociationLine>
+    <AssociationLine Name="Citas" Type="Library.ENCita" FixedFromPoint="true" FixedToPoint="true">
+      <Path>
+        <Point X="8.266" Y="7.911" />
+        <Point X="8.266" Y="9.312" />
+        <Point X="5" Y="9.312" />
+      </Path>
+    </AssociationLine>
+    <AssociationLine Name="Pedidos" Type="Library.ENPedido" FixedFromPoint="true" FixedToPoint="true">
+      <Path>
+        <Point X="9.078" Y="7.911" />
+        <Point X="9.078" Y="10.25" />
+        <Point X="10" Y="10.25" />
+      </Path>
+    </AssociationLine>
+    <TypeIdentifier>
+      <HashCode>EAQCABAAAEQAIBLFACQCgQAkAIVIANAASBAAAhIAAgY=</HashCode>
+      <FileName>ENUsuario.cs</FileName>
+    </TypeIdentifier>
+    <ShowAsAssociation>
+      <Property Name="Carrito" />
+    </ShowAsAssociation>
+    <ShowAsCollectionAssociation>
+      <Property Name="Citas" />
+      <Property Name="Reservas" />
+      <Property Name="Rentings" />
+      <Property Name="Seguros" />
+      <Property Name="Pedidos" />
+    </ShowAsCollectionAssociation>
+  </Class>
+  <Font Name="Segoe UI" Size="9" />
+</ClassDiagram>

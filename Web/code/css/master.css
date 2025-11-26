@@ -1,0 +1,322 @@
+﻿.container {
+    max-width: 960px;
+    --pos: center;
+}
+
+body {
+    overflow-x: hidden;
+}
+
+.icon-link > .bi {
+    width: .75em;
+    height: .75em;
+}
+
+.width-100 {
+    width: 100%;
+}
+
+/*
+ * Custom translucent site header
+ */
+
+.site-header {
+    background-color: rgba(0, 0, 0, .85);
+    -webkit-backdrop-filter: saturate(180%) blur(20px);
+    backdrop-filter: saturate(180%) blur(20px);
+}
+
+    .site-header a {
+        color: #8e8e8e;
+        transition: color .15s ease-in-out;
+    }
+
+        .site-header a:hover {
+            color: #fff;
+            text-decoration: none;
+        }
+
+/*
+ * Dummy devices (replace them with your own or something else entirely!)
+ */
+
+.product-device {
+    position: absolute;
+    right: 10%;
+    bottom: -30%;
+    width: 300px;
+    height: 540px;
+    background-color: #333;
+    border-radius: 21px;
+    transform: rotate(30deg);
+}
+
+    .product-device::before {
+        position: absolute;
+        top: 10%;
+        right: 10px;
+        bottom: 10%;
+        left: 10px;
+        content: "";
+        background-color: rgba(255, 255, 255, .1);
+        border-radius: 5px;
+    }
+
+.product-device-2 {
+    top: -25%;
+    right: auto;
+    bottom: 0;
+    left: 5%;
+    background-color: #e5e5e5;
+}
+
+
+/*
+ * Extra utilities
+ */
+
+.flex-equal > * {
+    flex: 1;
+}
+
+@media (min-width: 768px) {
+    .flex-md-equal > * {
+        flex: 1;
+    }
+}
+
+@media (max-width: 767.5px) {
+    .container {
+        --pos: absolute;
+    }
+
+    .static_menu {
+        flex-direction: column;
+    }
+
+    .dynamic_menu {
+        padding-left: 8px !important;
+        padding-right: 8px !important;
+    }
+}
+
+@media (max-width: 992px) {
+    #logo {
+        display: none;
+    }
+
+    .fa-cart-shopping {
+        padding-left: 50px;
+    }
+}
+
+li:has(.auxiliar) {
+    display: none !important;
+}
+
+.fa-cart-shopping {
+    padding-right: 20px;
+}
+
+.level1.nav-link {
+    transition: 0.5s;
+    border-radius: 20px;
+    padding-left: 20px !important;
+    padding-right: 20px !important;
+}
+
+    .level1.nav-link.popout {
+        padding-right: 30px !important;
+    }
+
+.level1 li {
+    padding-left: 5px;
+}
+
+a.popout {
+    background-image: none !important;
+}
+
+
+.dynamic_menu {
+    background: var(--bs-body-bg);
+    border-radius: 10px;
+    color: white;
+    width: auto !important;
+    border: 3px solid var(--bs-gray-700);
+    transition: 0.5s;
+    opacity: 0;
+    display: block !important;
+    pointer-events: none;
+    padding: 4px !important;
+}
+
+.hidden {
+    display: none !important;
+    opacity: 0;
+    transition: 0.5s;
+    background-color: rgb(28, 30, 31);
+    border: 2px solid grey;
+    border-radius: 20px;
+    transition-delay: 0.2s;
+}
+
+
+    .hidden li {
+        margin: 10px;
+    }
+
+        .hidden li a {
+            color: rgb(108, 117, 125);
+        }
+
+            .hidden li a:hover {
+                color: white;
+                transition: 0.5s;
+            }
+
+.carousel-control-next, .carousel-control-prev {
+    border-radius: 100%;
+    z-index: 0;
+}
+
+.hidden a {
+    border-width: 0px !important;
+}
+
+.selected {
+    --bs-text-opacity: 1;
+    color: white !important;
+}
+
+.level1 {
+    display: flex !important;
+    align-items: center;
+}
+
+.level2.selected {
+    color: white !important;
+}
+
+.static_menu {
+    width: 100% !important;
+    display: flex;
+    justify-content: space-between;
+}
+
+#Menu {
+    overflow: visible !important;
+}
+
+    #Menu a {
+        overflow: visible !important;
+    }
+
+        #Menu a.popout {
+            background-image: none !important;
+        }
+
+
+.fa-cart-shopping {
+    color: white;
+    transition: 0.5s;
+}
+
+    .fa-cart-shopping:hover {
+        text-shadow: 0 0 10px white;
+    }
+
+footer {
+    border-top: var(--bs-border-width) var(--bs-border-style) var(--bs-border-color) !important
+}
+
+.has-popup::after {
+    display: block;
+    margin-left: 4.5em;
+    top: 1.225em;
+    content: "";
+    border-top: .3em solid grey;
+    border-right: .3em solid transparent;
+    border-bottom: 0;
+    border-left: .3em solid transparent;
+    position: absolute;
+    transition: 0.5s;
+}
+
+
+
+.trigger li:hover .hidden {
+    display: block !important;
+    opacity: 1;
+}
+
+.trigger li a.level1 {
+    cursor: pointer;
+    user-select: none;
+}
+
+.trigger li:hover a.level1:not(:has(i, button)) {
+    color: black !important;
+    background: white;
+}
+
+.trigger li:hover::after {
+    border-top: .3em solid black !important;
+}
+
+.modal-sheet .modal-dialog {
+    width: 380px;
+    transition: bottom .75s ease-in-out;
+}
+
+.modal-sheet .modal-footer {
+    padding-bottom: 2rem;
+}
+
+.nav.col-12.col-lg-auto {
+    min-width: 0px !important;
+    width: auto
+}
+
+.text-end span {
+    border-radius: 50%;
+    width: 25px;
+    height: 25px;
+    background: var(--bs-body-bg);
+    font-size: 1.1em;
+    justify-content: center;
+    align-items: center;
+    display: inline-flex;
+    border: white solid 2px;
+    left: -37px;
+    position: relative;
+    top: -10px;
+}
+
+.text-end a {
+    text-decoration: none;
+    color: white;
+    font-weight: 600;
+}
+
+
+.form-floating > .form-control-plaintext ~ label::after, .form-floating > .form-control:focus ~ label::after, .form-floating > .form-control:not(:placeholder-shown) ~ label::after, .form-floating > .form-select ~ label::after {
+    background: none !important
+}
+
+.adjust-down {
+    position: relative;
+    bottom: -5px
+}
+
+.up{
+    top: -100px;
+    opacity: 0;
+    z-index: -1
+}
+
+.down {
+    top: 0px;
+    opacity: 1;
+    z-index: 1
+}

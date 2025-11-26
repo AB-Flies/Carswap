@@ -1,0 +1,1 @@
+﻿select * from seguro where fechaInicio = '24/05/2024'

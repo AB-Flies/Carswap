@@ -1,0 +1,18 @@
+﻿input[type="date"] {
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    appearance: none;
+    padding: 10px;
+    border: 2px solid #ccc;
+    border-radius: 5px;
+    font-size: 16px;
+    color: #333;
+}
+
+    /* Estilizar el ícono del calendario (solo en algunos navegadores) */
+    input[type="date"]::-webkit-calendar-picker-indicator {
+        background: url('https://example.com/calendar-icon.png') no-repeat center;
+        background-size: 20px 20px;
+        color: transparent;
+        cursor: pointer;
+    }
